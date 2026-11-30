@@ -81,7 +81,7 @@ Working examples of Cross-Origin Storage sharing real-world assets between unrel
 
 - [@types/wicg-cross-origin-storage](https://www.npmjs.com/package/@types/wicg-cross-origin-storage) - TypeScript type definitions for the proposed API. ([source](https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/wicg-cross-origin-storage))
 - [cos-resource-fetcher](https://github.com/GoogleChromeLabs/web-ai-demos/tree/main/cos-resource-fetcher) - Fetches large resource blobs, such as model weights and WebAssembly files, via Cross-Origin Storage when available, automatically falling back to the [Cache API](https://developer.mozilla.org/en-US/docs/Web/API/Cache).
-- [cos-serviceworker](https://github.com/web-ai-community/cos-serviceworker) - Sends the `Cross-Origin-Storage-Allow-Origin` header through a service worker, for hosts like GitHub Pages that cannot set response headers. ([npm](https://www.npmjs.com/package/cos-serviceworker), [demo](https://web-ai-community.github.io/cos-serviceworker/demo/with/))
+- [cos-serviceworker](https://github.com/tomayac/cos-serviceworker) - Sends the `Cross-Origin-Storage-Allow-Origin` header through a service worker, for hosts like GitHub Pages that cannot set response headers. ([npm](https://www.npmjs.com/package/cos-serviceworker), [demo](https://tomayac.github.io/cos-serviceworker/demo/with/))
 - [npm-sha256-hash-fetcher](https://github.com/tomayac/npm-sha256-hash-fetcher) - Zero-dependency library that fetches the latest resolved version and SHA-256 file hashes for npm packages via the jsDelivr API, for computing the hashes Cross-Origin Storage needs.
 
 ## Standardization
