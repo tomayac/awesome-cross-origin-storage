@@ -87,8 +87,6 @@ Working examples of Cross-Origin Storage sharing real-world assets between unrel
 ## Standardization
 
 - [Explainer](https://github.com/WICG/cross-origin-storage/blob/main/README.md) - The WICG explainer for the Cross-Origin Storage API, covering motivation and use cases.
-- [Overview slide deck](https://goo.gle/cos-slides) - Slides introducing Cross-Origin Storage, its motivation, and its design.
-- [Lightning talk slide deck](https://tomayac.github.io/cos-slides-lightning-talk/?offline#cos) - Interactive, shorter slide deck introducing Cross-Origin Storage.
 - [Spec](https://wicg.github.io/cross-origin-storage/) - The rendered Cross-Origin Storage API spec draft.
 - [W3C TAG Design Review](https://github.com/w3ctag/design-reviews/issues/1254) - Early incubation review of Cross-Origin Storage by the W3C Technical Architecture Group.
 - [Web Machine Learning WG resolution](https://www.w3.org/2026/10/26-webmachinelearning-minutes.html#0d8f) - TPAC 2026 resolution to investigate integrating WebNN caching with Cross-Origin Storage for cross-origin use of compiled models.
@@ -112,6 +110,7 @@ Working examples of Cross-Origin Storage sharing real-world assets between unrel
 ## Related
 
 - [A New Era of Web Storage (Cross-Origin Storage)](https://www.youtube.com/watch?v=in8hSRUKoxY) - YouTube video introducing Cross-Origin Storage, by Practical Coder.
+- [Ad Blocker Dev Summit 2026 slide deck](https://docs.google.com/presentation/d/1R0GEUnuPAkuy_YVC_ZNvRZmXZtW7Lujgf3WkqxctMmA/edit?usp=sharing) - Slides for "The cross-origin storage, or blocking hashes," a talk on Cross-Origin Storage in the context of ad blocking, by Thomas Steiner.
 - [Cross-Origin Storage API: Stop Downloading Twice](https://morello.dev/blog/cross-origin-storage-api) - Blog post explaining how Cross-Origin Storage lets sites share one cached copy of a file across origins by SHA-256 hash, by Dennis Morello.
 - [Cross-Origin Storage Could Make Local AI on the Web Practical](https://rebeccamdeprey.com/blog/cross-origin-storage-local-ai) - Blog post on reusing identical AI model files across origins with Cross-Origin Storage, with TypeScript examples, by Rebecca M. Deprey.
 - [Experimenting with the proposed Cross-Origin Storage API in Transformers.js](https://huggingface.co/blog/cross-origin-storage) - Hugging Face blog post on using Cross-Origin Storage to share large AI model files and WebAssembly runtimes across origins, by Thomas Steiner.
@@ -120,6 +119,8 @@ Working examples of Cross-Origin Storage sharing real-world assets between unrel
 - [I wanted the browser to just ship jQuery. Cross-Origin Storage came for rescue](https://alfy.blog/2026/08/31/cross-origin-storage.html) - Blog post on Cross-Origin Storage as a way to share large files across origins without leaking history, by Ahmad Alfy.
 - [Introducing the Cross-Origin Storage API](https://developer.chrome.com/blog/introducing-cross-origin-storage) - Chrome for Developers blog post introducing Cross-Origin Storage.
 - [JavaScript Weekly Issue 811](https://javascriptweekly.com/issues/811#:~:text=The%20Chrome%20team%20has%20proposed%20a%20Cross%2DOrigin%20Storage%20API%20for%20sites%20to%20share%20large%20assets%20like%20AI%20models%20and%20WASM%20modules%2C%20so%20users%20would%20only%20have%20to%20download%C2%A0them%C2%A0once.) - Newsletter issue featuring Cross-Origin Storage.
+- [Lightning talk slide deck](https://tomayac.github.io/cos-slides-lightning-talk/?offline#cos) - Interactive, shorter slide deck introducing Cross-Origin Storage.
+- [Overview slide deck](https://goo.gle/cos-slides) - Slides introducing Cross-Origin Storage, its motivation, and its design.
 - [ShopTalk Show 732: Thomas Steiner on New Cross-Origin Storage APIs](https://shoptalkshow.com/732/) - Podcast episode about Cross-Origin Storage, with Thomas Steiner.
 - [The Cross-Origin Storage API](https://www.youtube.com/watch?v=akM-Mt667Y4) - Talk introducing Cross-Origin Storage, from Web AI Summit 2026.
 - [What is Cross-Origin Storage - Thomas Steiner](https://www.wearedevelopers.com/videos/2162-what-is-cross-origin-storage-thomas-steiner) - WeAreDevelopers podcast episode about Cross-Origin Storage, with Thomas Steiner.
