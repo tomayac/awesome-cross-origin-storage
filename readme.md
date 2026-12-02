@@ -88,6 +88,8 @@ Working examples of Cross-Origin Storage sharing real-world assets between unrel
 
 - [Explainer](https://github.com/WICG/cross-origin-storage/blob/main/README.md) - The WICG explainer for the Cross-Origin Storage API, covering motivation and use cases.
 - [Spec](https://wicg.github.io/cross-origin-storage/) - The rendered Cross-Origin Storage API spec draft.
+- [Security and privacy questionnaire](https://github.com/WICG/cross-origin-storage/blob/main/security-privacy-questionnaire.md) - Answers to the W3C TAG's self-review questionnaire on security and privacy for Cross-Origin Storage.
+- [Societal impact questionnaire](https://github.com/WICG/cross-origin-storage/blob/main/societal-impact-questionnaire.md) - Answers to the self-review questionnaire on the societal impact of Cross-Origin Storage.
 - [W3C TAG Design Review](https://github.com/w3ctag/design-reviews/issues/1254) - Early incubation review of Cross-Origin Storage by the W3C Technical Architecture Group.
 - [Web Machine Learning WG resolution](https://www.w3.org/2026/10/26-webmachinelearning-minutes.html#0d8f) - TPAC 2026 resolution to investigate integrating WebNN caching with Cross-Origin Storage for cross-origin use of compiled models.
 - [WebNN issue: compiled graphs](https://github.com/webmachinelearning/webnn/issues/971) - Tracks the resolution above, with a proposal to share compiled WebNN graphs across sites as Cross-Origin Storage derived artifacts through a `constant()` overload that takes a `Blob`.
