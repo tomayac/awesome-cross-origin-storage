@@ -127,7 +127,7 @@ Working examples of Cross-Origin Storage sharing real-world assets between unrel
 - [Lightning talk slide deck](https://tomayac.github.io/cos-slides-lightning-talk/?offline#cos) - Interactive, shorter slide deck introducing Cross-Origin Storage, by Thomas Steiner.
 - [Overview slide deck](https://goo.gle/cos-slides) - Slides introducing Cross-Origin Storage, its motivation, and its design, by Thomas Steiner.
 - [ShopTalk Show 732: Thomas Steiner on New Cross-Origin Storage APIs](https://shoptalkshow.com/732/) - Podcast episode about Cross-Origin Storage, with Thomas Steiner.
-- [The Cross-Origin Storage API](https://www.youtube.com/watch?v=akM-Mt667Y4) - Talk introducing Cross-Origin Storage, from Web AI Summit 2026.
+- [The Cross-Origin Storage API](https://www.youtube.com/watch?v=akM-Mt667Y4) - Talk introducing Cross-Origin Storage, from Web AI Summit 2026, by Thomas Steiner.
 - [What is Cross-Origin Storage - Thomas Steiner](https://www.wearedevelopers.com/videos/2162-what-is-cross-origin-storage-thomas-steiner) - WeAreDevelopers podcast episode about Cross-Origin Storage, with Thomas Steiner.
 - [Working Draft podcast: Cross-Origin Storage API – Caching über Origins hinweg, mit Thomas Steiner](https://workingdraft.de/723/) - Podcast episode about Cross-Origin Storage, with Thomas Steiner. In German.
 
