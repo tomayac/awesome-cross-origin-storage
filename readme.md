@@ -119,13 +119,13 @@ Working examples of Cross-Origin Storage sharing real-world assets between unrel
 - [Experimenting with the proposed Cross-Origin Storage API in Transformers.js](https://huggingface.co/blog/cross-origin-storage) - Hugging Face blog post on using Cross-Origin Storage to share large AI model files and WebAssembly runtimes across origins, by Thomas Steiner.
 - [FE News 2026-12](https://fenews.substack.com/i/227463731/introducing-the-cross-origin-storage-api) - Newsletter issue featuring Cross-Origin Storage. In Korean.
 - [Frontend Focus Issue 767](https://frontendfoc.us/issues/767#:~:text=Introducing%20the%20Cross,THOMAS%20STEINER) - Newsletter issue featuring Cross-Origin Storage.
-- [HTMHell Advent Calendar](https://www.htmhell.dev/adventcalendar/2026/14/) - Advent calendar article about Cross-Origin Storage.
+- [HTMHell Advent Calendar](https://www.htmhell.dev/adventcalendar/2026/14/) - Advent calendar article about Cross-Origin Storage, by Thomas Steiner.
 - [HTTP cache partitioning: the same image, downloaded twice](https://joanleon.dev/en/http-cache-partitioning-cross-origin-storage/) - Blog post on why cache partitioning makes browsers re-download identical cross-site resources, and what Cross-Origin Storage proposes to fix it, by Joan León.
 - [I wanted the browser to just ship jQuery. Cross-Origin Storage came for rescue](https://alfy.blog/2026/08/31/cross-origin-storage.html) - Blog post on Cross-Origin Storage as a way to share large files across origins without leaking history, by Ahmad Alfy.
-- [Introducing the Cross-Origin Storage API](https://developer.chrome.com/blog/introducing-cross-origin-storage) - Chrome for Developers blog post introducing Cross-Origin Storage.
+- [Introducing the Cross-Origin Storage API](https://developer.chrome.com/blog/introducing-cross-origin-storage) - Chrome for Developers blog post introducing Cross-Origin Storage, by Thomas Steiner.
 - [JavaScript Weekly Issue 811](https://javascriptweekly.com/issues/811#:~:text=The%20Chrome%20team%20has%20proposed%20a%20Cross%2DOrigin%20Storage%20API%20for%20sites%20to%20share%20large%20assets%20like%20AI%20models%20and%20WASM%20modules%2C%20so%20users%20would%20only%20have%20to%20download%C2%A0them%C2%A0once.) - Newsletter issue featuring Cross-Origin Storage.
-- [Lightning talk slide deck](https://tomayac.github.io/cos-slides-lightning-talk/?offline#cos) - Interactive, shorter slide deck introducing Cross-Origin Storage.
-- [Overview slide deck](https://goo.gle/cos-slides) - Slides introducing Cross-Origin Storage, its motivation, and its design.
+- [Lightning talk slide deck](https://tomayac.github.io/cos-slides-lightning-talk/?offline#cos) - Interactive, shorter slide deck introducing Cross-Origin Storage, by Thomas Steiner.
+- [Overview slide deck](https://goo.gle/cos-slides) - Slides introducing Cross-Origin Storage, its motivation, and its design, by Thomas Steiner.
 - [ShopTalk Show 732: Thomas Steiner on New Cross-Origin Storage APIs](https://shoptalkshow.com/732/) - Podcast episode about Cross-Origin Storage, with Thomas Steiner.
 - [The Cross-Origin Storage API](https://www.youtube.com/watch?v=akM-Mt667Y4) - Talk introducing Cross-Origin Storage, from Web AI Summit 2026.
 - [What is Cross-Origin Storage - Thomas Steiner](https://www.wearedevelopers.com/videos/2162-what-is-cross-origin-storage-thomas-steiner) - WeAreDevelopers podcast episode about Cross-Origin Storage, with Thomas Steiner.
