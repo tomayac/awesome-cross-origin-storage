@@ -119,6 +119,7 @@ Working examples of Cross-Origin Storage sharing real-world assets between unrel
 - [Experimenting with the proposed Cross-Origin Storage API in Transformers.js](https://huggingface.co/blog/cross-origin-storage) - Hugging Face blog post on using Cross-Origin Storage to share large AI model files and WebAssembly runtimes across origins, by Thomas Steiner.
 - [FE News 2026-12](https://fenews.substack.com/i/227463731/introducing-the-cross-origin-storage-api) - Newsletter issue featuring Cross-Origin Storage. In Korean.
 - [Frontend Focus Issue 767](https://frontendfoc.us/issues/767#:~:text=Introducing%20the%20Cross,THOMAS%20STEINER) - Newsletter issue featuring Cross-Origin Storage.
+- [HTMHell Advent Calendar 2026, Day 14](https://www.htmhell.dev/adventcalendar/2026/14/) - Advent calendar article about Cross-Origin Storage.
 - [HTTP cache partitioning: the same image, downloaded twice](https://joanleon.dev/en/http-cache-partitioning-cross-origin-storage/) - Blog post on why cache partitioning makes browsers re-download identical cross-site resources, and what Cross-Origin Storage proposes to fix it, by Joan León.
 - [I wanted the browser to just ship jQuery. Cross-Origin Storage came for rescue](https://alfy.blog/2026/08/31/cross-origin-storage.html) - Blog post on Cross-Origin Storage as a way to share large files across origins without leaking history, by Ahmad Alfy.
 - [Introducing the Cross-Origin Storage API](https://developer.chrome.com/blog/introducing-cross-origin-storage) - Chrome for Developers blog post introducing Cross-Origin Storage.
