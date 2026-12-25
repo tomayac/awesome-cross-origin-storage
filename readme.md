@@ -131,6 +131,7 @@ Working examples of Cross-Origin Storage sharing real-world assets between unrel
 - [ShopTalk Show 732: Thomas Steiner on New Cross-Origin Storage APIs](https://shoptalkshow.com/732/) - Podcast episode about Cross-Origin Storage, with Thomas Steiner.
 - [The Cross-Origin Storage API](https://www.youtube.com/watch?v=akM-Mt667Y4) - Talk introducing Cross-Origin Storage, from Web AI Summit 2026, by Thomas Steiner.
 - [What is Cross-Origin Storage - Thomas Steiner](https://www.wearedevelopers.com/videos/2162-what-is-cross-origin-storage-thomas-steiner) - WeAreDevelopers podcast episode about Cross-Origin Storage, with Thomas Steiner.
+- [Why Browser AI Apps Download the Same Model Twice](https://webgpu.com/stories/browser-ai-model-caching/#share-one-copy-between-sites) - Article on why Chrome stores a separate copy of the same AI model for each site, with a section on how Cross-Origin Storage would let sites share one copy, by WebGPU.com.
 - [Working Draft podcast: Cross-Origin Storage API – Caching über Origins hinweg, mit Thomas Steiner](https://workingdraft.de/723/) - Podcast episode about Cross-Origin Storage, with Thomas Steiner. In German.
 
 ## Contributing
